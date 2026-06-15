@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    color: #000000;
+    background: radial-gradient(circle at top left, rgba(255, 248, 220, 0.45), transparent 25%),
+                linear-gradient(180deg, #c89a3c 0%, #8b6914 100%);
+}
+
+
+
+nav {
+    background-color: rgba(92, 64, 20, 0.92);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #fef3d8;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe8a3;
+}
+
+
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+
+
+.column {
+    width: 45%;
+    float: left;
+    margin: 2%;
+    background-color: rgba(255, 250, 240, 0.96);
+    color: #000000;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(218, 180, 105, 0.5);
+    box-shadow: 0 14px 30px rgba(92, 64, 20, 0.12);
+}
+
+
+
+.person {
+    width: 40%;
+    float: left;
+    margin: 20px;
+    background-color: rgba(255, 250, 240, 0.96);
+    color: #000000;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 14px 30px rgba(92, 64, 20, 0.12);
+    border: 1px solid rgba(218, 180, 105, 0.5);
+}
+
+.person img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.info {
+    height: 100px;
+    overflow: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+
+
+form {
+    width: 400px;
+    margin: auto;
+    background-color: rgba(255, 250, 240, 0.98);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 14px 32px rgba(92, 64, 20, 0.12);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #d4b896;
+    background-color: #fffbf4;
+}
+
+input[type="submit"] {
+    background-color: #b8860b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+input[type="submit"]:hover {
+    background-color: #daa520;
+}
+
+ 
+
+footer {
+    background-color: rgba(92, 64, 20, 0.92);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
